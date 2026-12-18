@@ -1,12 +1,20 @@
 # Mir Asad Alam
 
-**Applied machine learning · Natural language processing · Information retrieval**
+**Applied machine learning · Data analysis · Forecasting · NLP**
 
 Hyderabad, India · [LinkedIn](https://in.linkedin.com/in/mir-asad-alam-6957801b0) · [asadalam232@gmail.com](mailto:asadalam232@gmail.com)
 
-I build Python tools that help people sort requests and find answers in documents. I’m interested in how systems handle uncertainty, from deciding when a support ticket needs a human to showing the source behind a search result.
+I’m an AI and machine learning intern at Full Stack Academy in Hyderabad. My Python projects explore how to forecast retail sales, route support tickets and find answers in technical documentation.
 
 ## Featured projects
+
+### [Sales Data Analysis & Prediction System](https://github.com/mirasadalam/sales-data-analysis-prediction)
+
+This retail case study uses pandas and scikit-learn to analyze 9,994 order lines from Tableau’s fictional Superstore dataset. Furniture ranked second in revenue but earned a profit margin of just **2.49%**.
+
+On the 2018 test year, Ridge regression **reduced monthly sales forecast RMSE by 25.1%** compared with repeating the previous year’s monthly sales. Linear regression had the lowest mean absolute error.
+
+[Explore the Jupyter notebook](https://github.com/mirasadalam/sales-data-analysis-prediction/blob/main/notebooks/sales_analysis.ipynb) · [Compare model results](https://github.com/mirasadalam/sales-data-analysis-prediction/blob/main/reports/metrics.csv)
 
 ### [TriageKit](https://github.com/mirasadalam/TriageKit)
 
@@ -22,7 +30,7 @@ This project explores retrieval for retrieval-augmented generation (RAG). The de
 
 ## How I work
 
-I keep these demos easy to run locally with Python’s standard library. Both include browser interfaces, automated tests and GitHub Actions workflows.
+I include automated tests and setup instructions in all three repositories. The sales notebook walks through data cleaning, visualization and chronological model evaluation. TriageKit and SourceLens run locally with Python’s standard library and include browser demos and GitHub Actions workflows.
 
 ## Learning
 
