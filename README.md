@@ -2,7 +2,7 @@
 
 **Applied machine learning · Natural language processing · Information retrieval**
 
-Hyderabad, India · [LinkedIn](https://in.linkedin.com/in/mir-asad-alam-6957801b0)
+Hyderabad, India · [LinkedIn](https://in.linkedin.com/in/mir-asad-alam-6957801b0) · [asadalam232@gmail.com](mailto:asadalam232@gmail.com)
 
 I build Python tools that help people sort requests and find answers in documents. I’m interested in how systems handle uncertainty, from deciding when a support ticket needs a human to showing the source behind a search result.
 
